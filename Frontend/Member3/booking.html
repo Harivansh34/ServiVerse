@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book a Service - LocalService</title>
+
+    <link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brandmark">LS</div>
+
+            <div>
+                <b>LocalService</b>
+                <small>Trusted local services</small>
+            </div>
+        </div>
+
+        <a href="#" class="back-link">← Back to Services</a>
+    </header>
+
+
+    <main class="page-container">
+
+        <div class="page-heading">
+            <span class="eyebrow">LOCAL SERVICE BOOKING</span>
+
+            <h1>Book a Service</h1>
+
+            <p>
+                Complete the details below to book a trusted local professional.
+            </p>
+        </div>
+
+
+        <div class="booking-layout">
+
+            <!-- LEFT SIDE -->
+            <section class="booking-card">
+
+                <div class="service-header">
+                    <div class="service-icon">🔧</div>
+
+                    <div>
+                        <h2>Plumbing Service</h2>
+                        <p>Professional plumbing service</p>
+                    </div>
+
+                    <strong>₹500</strong>
+                </div>
+
+
+                <div class="steps">
+
+                    <div class="step active">
+                        <span>1</span>
+                        <p>Service</p>
+                    </div>
+
+                    <div class="step">
+                        <span>2</span>
+                        <p>Date & Time</p>
+                    </div>
+
+                    <div class="step">
+                        <span>3</span>
+                        <p>Address</p>
+                    </div>
+
+                    <div class="step">
+                        <span>4</span>
+                        <p>Confirm</p>
+                    </div>
+
+                </div>
+
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+                        <label for="provider">
+                            Select Provider
+                        </label>
+
+                        <select id="provider" required>
+                            <option value="">Choose a provider</option>
+                            <option value="Rohit Sharma">
+                                Rohit Sharma - ⭐ 4.8
+                            </option>
+                            <option value="Amit Kumar">
+                                Amit Kumar - ⭐ 4.7
+                            </option>
+                            <option value="Suresh Patel">
+                                Suresh Patel - ⭐ 4.8
+                            </option>
+                            <option value="Neha Singh">
+                                Neha Singh - ⭐ 4.6
+                            </option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="date">
+                                Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="date"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="time">
+                                Time
+                            </label>
+
+                            <input
+                                type="time"
+                                id="time"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="address">
+                            Service Address
+                        </label>
+
+                        <input
+                            type="text"
+                            id="address"
+                            placeholder="Enter your complete address"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="instructions">
+                            Special Instructions
+                        </label>
+
+                        <textarea
+                            id="instructions"
+                            rows="4"
+                            placeholder="Tell the provider anything they should know..."
+                        ></textarea>
+                    </div>
+
+
+                    <div class="form-actions">
+
+                        <button
+                            type="button"
+                            class="btn secondary"
+                            onclick="goBack()"
+                        >
+                            Back
+                        </button>
+
+                        <button
+                            type="submit"
+                            class="btn primary"
+                        >
+                            Confirm Booking
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+
+            <!-- RIGHT SIDE -->
+            <aside class="summary-card">
+
+                <h2>Booking Summary</h2>
+
+                <div class="summary-item">
+                    <span>Service</span>
+                    <strong>Plumbing Service</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Starting Price</span>
+                    <strong>₹500</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Provider</span>
+                    <strong id="summaryProvider">
+                        Not selected
+                    </strong>
+                </div>
+
+                <hr>
+
+                <div class="total">
+                    <span>Total</span>
+                    <strong>₹500</strong>
+                </div>
+
+                <div class="secure-box">
+                    🔒
+                    <div>
+                        <strong>Secure Booking</strong>
+                        <p>
+                            Your booking information is kept secure.
+                        </p>
+                    </div>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <script src="booking.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Status - LocalService</title>
+
+    <link rel="stylesheet" href="status.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="brand">
+
+            <div class="brandmark">LS</div>
+
+            <div>
+                <b>LocalService</b>
+                <small>Trusted local services</small>
+            </div>
+
+        </div>
+
+        <a href="my-bookings.html" class="back-link">
+            ← My Bookings
+        </a>
+
+    </header>
+
+
+    <main class="page-container">
+
+        <div class="page-heading">
+
+            <span class="eyebrow">
+                BOOKING TRACKER
+            </span>
+
+            <h1>Booking Status</h1>
+
+            <p>
+                Track the current status of your service booking.
+            </p>
+
+        </div>
+
+
+        <section id="statusContainer">
+
+            <!-- Booking status will be loaded by JavaScript -->
+
+        </section>
+
+
+        <section id="noBooking" class="no-booking">
+
+            <div class="empty-icon">📋</div>
+
+            <h2>No Booking Found</h2>
+
+            <p>
+                Please create a booking first to check its status.
+            </p>
+
+            <a href="booking.html" class="btn primary">
+                Book a Service
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <script src="status.js"></script>
+
+</body>
+
+</html>

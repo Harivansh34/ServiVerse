@@ -1,0 +1,281 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #172033;
+    background: #f6f9fc;
+}
+
+/* Header */
+
+.topbar {
+    height: 66px;
+    background: #ffffff;
+    border-bottom: 1px solid #e6ebf2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brandmark {
+    width: 34px;
+    height: 34px;
+    border-radius: 12px 12px 12px 5px;
+    background: #1677ee;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.brand b {
+    font-size: 17px;
+}
+
+.brand small {
+    display: block;
+    color: #9aa4b2;
+    font-size: 9px;
+    margin-top: 2px;
+}
+
+.back-link {
+    color: #1677ee;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Main */
+
+.page-container {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #1677ee;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.page-heading h1 {
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.page-heading p {
+    color: #718096;
+    font-size: 13px;
+}
+
+/* Review Card */
+
+.review-card {
+    background: white;
+    border: 1px solid #e6ebf2;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e6ebf2;
+    margin-bottom: 25px;
+}
+
+.service-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: #eaf3ff;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.service-header h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.service-header p {
+    margin: 5px 0 0;
+    color: #718096;
+    font-size: 11px;
+}
+
+/* Form */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+/* Rating */
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 30px;
+    color: #dfe5ed;
+    cursor: pointer;
+    margin: 0;
+    transition: 0.2s;
+}
+
+.rating label:hover,
+.rating label:hover ~ label,
+.rating input:checked ~ label {
+    color: #f5b301;
+}
+
+/* Textarea */
+
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dfe5ed;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 12px;
+    resize: vertical;
+    outline: none;
+}
+
+.form-group textarea:focus {
+    border-color: #1677ee;
+}
+
+/* Buttons */
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn.primary {
+    background: #1677ee;
+    border: 1px solid #1677ee;
+    color: white;
+}
+
+.btn.secondary {
+    background: white;
+    border: 1px solid #d9e1eb;
+    color: #4c5b70;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Success Message */
+
+.success-message {
+    display: none;
+    background: white;
+    border: 1px solid #e6ebf2;
+    border-radius: 10px;
+    padding: 40px 25px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.success-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #eaf8ef;
+    color: #25834a;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.success-message h2 {
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.success-message p {
+    color: #718096;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .topbar {
+        padding: 0 18px;
+    }
+
+    .page-container {
+        padding: 25px 15px;
+    }
+
+    .review-card {
+        padding: 20px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .form-actions .btn {
+        text-align: center;
+    }
+
+}

@@ -30,17 +30,17 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
-        working-directory: "Frontend/Unified Frontend "
+        working-directory: "Frontend/Unified Frontend"
         run: npm install
 
       - name: Build React application
-        working-directory: "Frontend/Unified Frontend "
+        working-directory: "Frontend/Unified Frontend"
         run: npm run build
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "Frontend/Unified Frontend /dist"
+          path: "Frontend/Unified Frontend/dist"
 
   deploy:
     environment:

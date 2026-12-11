@@ -146,9 +146,7 @@ Keep environment variables private. Never upload your actual `.env` files, passw
 
 Use `.env.example` files to document required configuration without exposing secrets.
 
-## 📸 Screenshots
-
-Screenshots of the application can be added here to demonstrate:
+## 📸 Pages
 
 - Home page
 - Login and registration

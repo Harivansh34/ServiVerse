@@ -1,5 +1,29 @@
+
+# Dependencies
 node_modules/
+
+# Environment files
 .env
+.env.*
+!.env.example
+
+# macOS
 .DS_Store
+
+# Build output
 dist/
 build/
+coverage/
+
+# Backend uploaded files
+Backend/uploads/*
+!Backend/uploads/profiles/
+Backend/uploads/profiles/*
+!Backend/uploads/profiles/.gitkeep
+
+# Project backup and archive
+Backend.zip
+Frontend/Unified Frontend Backup/
+Frontend/Devesh/
+Frontend/Harsh Kumar/
+Frontend/Jitendra/

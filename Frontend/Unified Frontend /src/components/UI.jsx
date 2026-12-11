@@ -1,0 +1,10 @@
+import { Search, ArrowUpRight, MoreHorizontal, Inbox } from 'lucide-react';
+export function PageHeading({eyebrow,title,description,action}) { return <div className="page-heading"><div><div className="eyebrow">{eyebrow}</div><h2>{title}</h2>{description&&<p>{description}</p>}</div>{action&&<div className="heading-action">{action}</div>}</div>; }
+export function StatCard({label,value,change,icon:Icon,tone='blue'}) { return <div className="stat-card"><div className="stat-top"><span>{label}</span><div className={`stat-icon ${tone}`}><Icon size={19}/></div></div><div className="stat-value">{value}</div><div className="stat-foot">{change}</div></div>; }
+export function StatusBadge({status}) { const cls=(status||'').toLowerCase().replaceAll(' ','-'); return <span className={`status-badge ${cls}`}>{String(status||'Unknown').replaceAll('-', ' ').replace(/\b\w/g, c=>c.toUpperCase())}</span>; }
+export function SearchBox({value,onChange,placeholder='Search...'}) { return <label className="search-box"><Search size={17}/><input value={value} onChange={e=>onChange(e.target.value)} placeholder={placeholder}/></label>; }
+export function EmptyState({title='No records found',description='Try changing your search or filters.'}) { return <div className="empty-state"><div className="empty-icon"><Inbox size={23}/></div><strong>{title}</strong><p>{description}</p></div>; }
+export function TableShell({children}) { return <div className="table-wrap"><table>{children}</table></div>; }
+export function Panel({title,subtitle,action,children}) { return <section className="panel"><div className="panel-header"><div><h3>{title}</h3>{subtitle&&<p>{subtitle}</p>}</div>{action}</div>{children}</section>; }
+export function PrimaryButton({children,onClick,type='button',variant='primary',disabled=false}) { return <button type={type} disabled={disabled} className={`btn ${variant}`} onClick={onClick}>{children}</button>; }
+export function SelectFilter({value,onChange,options}) { return <select className="filter-select" value={value} onChange={e=>onChange(e.target.value)}>{options.map(x=><option key={x} value={x}>{x==='All'?'All statuses':x}</option>)}</select>; }

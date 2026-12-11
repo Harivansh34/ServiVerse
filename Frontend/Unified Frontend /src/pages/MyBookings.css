@@ -1,0 +1,35 @@
+
+.my-booking-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.my-booking-details-button {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.my-booking-details-button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .my-booking-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .my-booking-details-button {
+    text-align: center;
+  }
+}

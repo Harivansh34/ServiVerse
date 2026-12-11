@@ -1,0 +1,53 @@
+
+/* Shared ServiVerse public navbar styling */
+
+.m2-public-site.public-browse-site {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.m2-public-site .navbar {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.m2-public-site .public-brand-logo {
+  width: 220px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Consistent active navigation link on every public page */
+.m2-public-site .navbar .nav-links a.active {
+  color: var(--blue, #4f46e5);
+}
+
+.m2-public-site .navbar .nav-links a.active::after {
+  transform: scaleX(1);
+}
+
+/* Keep public page content between navbar and footer */
+.m2-public-site .public-browse-content {
+  flex: 1;
+  width: 100%;
+}
+
+/* Consistent footer placement */
+.m2-public-site.public-browse-site > footer {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+/* Responsive logo sizing */
+@media (max-width: 720px) {
+  .m2-public-site .public-brand-logo {
+    width: 190px;
+  }
+}
+
+@media (max-width: 440px) {
+  .m2-public-site .public-brand-logo {
+    width: 175px;
+  }
+}

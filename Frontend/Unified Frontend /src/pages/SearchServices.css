@@ -1,0 +1,268 @@
+
+.search-services-page {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 28px 20px;
+  color: #222;
+}
+
+.search-services-header {
+  margin-bottom: 25px;
+}
+
+.search-services-eyebrow {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.search-services-header h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.search-services-header p {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.search-services-panel {
+  padding: 22px;
+  margin-bottom: 28px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.search-services-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.search-services-input-wrap span {
+  color: #64748b;
+  font-size: 27px;
+}
+
+.search-services-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+}
+
+.search-services-filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.search-services-filter {
+  display: flex;
+  flex: 1;
+  min-width: 180px;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.search-services-filter label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+}
+
+.search-services-filter select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+}
+
+.search-services-clear {
+  padding: 11px 16px;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-services-clear:hover {
+  background: #eff6ff;
+}
+
+.search-services-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.search-services-results-heading h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.search-services-results-heading span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.search-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.search-service-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+}
+
+.search-service-image {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+}
+
+.search-service-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.search-service-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px;
+}
+
+.search-service-category {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.search-service-content h3 {
+  margin: 13px 0 8px;
+  font-size: 19px;
+}
+
+.search-service-content p {
+  flex: 1;
+  margin: 0 0 18px;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.search-service-button {
+  width: 100%;
+  padding: 11px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-service-button:hover {
+  background: #1d4ed8;
+}
+
+.search-services-message {
+  padding: 35px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+  color: #666;
+}
+
+.search-services-message h3 {
+  margin-top: 0;
+  color: #222;
+}
+
+.search-services-error {
+  color: #991b1b;
+}
+
+.search-services-error button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .search-services-page {
+    padding: 20px 12px;
+  }
+
+  .search-services-header h1 {
+    font-size: 25px;
+  }
+
+  .search-services-panel {
+    padding: 16px;
+  }
+
+  .search-services-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .search-services-filter {
+    min-width: 0;
+  }
+
+  .search-services-clear {
+    width: 100%;
+  }
+
+  .search-services-grid {
+    grid-template-columns: 1fr;
+  }
+}

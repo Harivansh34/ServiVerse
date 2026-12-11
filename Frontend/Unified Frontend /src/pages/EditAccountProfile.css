@@ -1,0 +1,338 @@
+
+.account-edit-page {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 12px 0 40px;
+  color: #172033;
+}
+
+.account-edit-heading {
+  margin-bottom: 25px;
+}
+
+.account-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+  color: #526078;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 25px;
+  padding: 0;
+}
+
+.account-back-button:hover {
+  color: #2563eb;
+}
+
+.account-edit-eyebrow {
+  display: block;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 9px;
+}
+
+.account-edit-heading h1 {
+  font-size: clamp(27px, 4vw, 36px);
+  margin: 0 0 8px;
+  letter-spacing: -1px;
+}
+
+.account-edit-heading p {
+  color: #68758a;
+  margin: 0;
+  font-size: 15px;
+}
+
+.account-edit-card {
+  background: #ffffff;
+  border: 1px solid #e6eaf0;
+  border-radius: 17px;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.045);
+}
+
+.account-photo-section {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.account-photo-preview {
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf1ff;
+  color: #2563eb;
+  font-size: 35px;
+  font-weight: 700;
+  border: 4px solid #f1f5ff;
+}
+
+.account-photo-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.account-photo-details h2 {
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.account-photo-details p {
+  color: #68758a;
+  font-size: 13px;
+  margin: 0 0 14px;
+}
+
+.account-photo-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.account-upload-button,
+.account-remove-photo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  box-sizing: border-box;
+  padding: 10px 15px;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.account-upload-button {
+  background: #eff5ff;
+  color: #2459bb;
+  border: 1px solid #dce8ff;
+}
+
+.account-upload-button:hover {
+  background: #e0ebff;
+  border-color: #c5d8ff;
+}
+
+.account-upload-button input {
+  display: none;
+}
+
+.account-remove-photo-button {
+  color: #b42318;
+  background: #fff5f4;
+  border: 1px solid #fecdca;
+}
+
+.account-remove-photo-button:hover {
+  color: #912018;
+  background: #fee4e2;
+  border-color: #fda29b;
+}
+
+.account-remove-photo-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.account-photo-details small,
+.account-form-field small {
+  display: block;
+  color: #8792a4;
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+.account-edit-divider {
+  height: 1px;
+  background: #edf0f4;
+  margin: 30px 0;
+}
+
+.account-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  color: #2563eb;
+}
+
+.account-form-heading h2 {
+  color: #172033;
+  font-size: 18px;
+  margin: 0;
+}
+
+.account-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.account-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.account-form-field > span {
+  font-size: 13px;
+  color: #344054;
+  font-weight: 700;
+}
+
+.account-form-field input,
+.account-form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dce2eb;
+  border-radius: 9px;
+  padding: 12px 13px;
+  font: inherit;
+  font-size: 14px;
+  color: #172033;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.account-form-field input:focus,
+.account-form-field textarea:focus {
+  border-color: #5489ed;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+.account-form-field input:disabled {
+  color: #8792a4;
+  background: #f6f8fb;
+  cursor: not-allowed;
+}
+
+.account-form-field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.account-address-field {
+  grid-column: 1 / -1;
+}
+
+.account-form-error,
+.account-form-success {
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.account-form-error {
+  color: #b42318;
+  background: #fff1f0;
+  border: 1px solid #ffd8d5;
+}
+
+.account-form-success {
+  color: #067647;
+  background: #ecfdf3;
+  border: 1px solid #abefc6;
+}
+
+.account-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #edf0f4;
+}
+
+.account-cancel-button,
+.account-save-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 9px;
+  padding: 11px 19px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.account-cancel-button {
+  color: #475467;
+  background: #ffffff;
+  border: 1px solid #dce2eb;
+}
+
+.account-save-button {
+  color: #ffffff;
+  background: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.account-save-button:hover {
+  background: #1d4ed8;
+}
+
+.account-cancel-button:disabled,
+.account-save-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+  .account-edit-card {
+    padding: 20px;
+  }
+
+  .account-photo-section {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .account-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .account-address-field {
+    grid-column: auto;
+  }
+
+  .account-edit-actions {
+    flex-direction: column-reverse;
+  }
+
+  .account-cancel-button,
+  .account-save-button {
+    width: 100%;
+  }
+
+  .account-photo-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .account-upload-button,
+  .account-remove-photo-button {
+    width: 100%;
+  }
+}

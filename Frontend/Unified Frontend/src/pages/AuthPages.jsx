@@ -312,7 +312,7 @@ export function AuthShell({ title, subtitle, children }) {
 
         <Link to="/" className="auth-brand">
           <img
-            src="/serviverse-logo.svg"
+            src={`${import.meta.env.BASE_URL}serviverse-logo.svg`}
             alt="ServiVerse"
             className="auth-brand-logo"
           />

@@ -159,7 +159,7 @@ export default function Layout() {
             aria-label="ServiVerse home"
           >
             <img
-              src="/serviverse-logo.svg"
+              src={`${import.meta.env.BASE_URL}serviverse-logo.svg`}
               alt="ServiVerse"
               className="brand-logo"
             />

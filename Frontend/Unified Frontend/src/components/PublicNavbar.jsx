@@ -57,7 +57,7 @@ export default function PublicNavbar({ activePage }) {
         aria-label="ServiVerse home"
       >
         <img
-          src="/serviverse-logo.svg"
+          src={`${import.meta.env.BASE_URL}serviverse-logo.svg`}
           alt="ServiVerse"
           className="public-brand-logo"
         />

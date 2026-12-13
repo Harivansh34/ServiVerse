@@ -37,6 +37,10 @@ jobs:
         working-directory: "Frontend/Unified Frontend"
         run: npm run build
 
+      - name: Add React Router fallback
+        working-directory: "Frontend/Unified Frontend"
+        run: cp dist/index.html dist/404.html
+
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:

@@ -560,3 +560,124 @@
     min-height: 49px;
   }
 }
+
+
+
+/* =========================================
+   GOOGLE AND GITHUB SOCIAL AUTHENTICATION
+========================================= */
+
+.auth-social-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  margin: 1px 0;
+}
+
+.auth-divider span {
+  height: 1px;
+  flex: 1;
+  background: #e5eaf1;
+}
+
+.auth-divider small {
+  color: #98a2b3;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  white-space: nowrap;
+}
+
+.auth-social-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.auth-social-button {
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid #dce3ed;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #26364b;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.auth-social-button svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+
+.auth-social-button:hover {
+  border-color: #a9bfe0;
+  background: #f8faff;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 12px rgba(15, 35, 65, 0.06);
+}
+
+.auth-social-button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.2);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .auth-social-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-social-button {
+    min-height: 47px;
+  }
+}
+
+
+/* Clean social authentication brand icons */
+
+.auth-social-button {
+  gap: 10px;
+  font-size: 13px;
+}
+
+.auth-social-button svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.auth-google-icon {
+  width: 19px !important;
+  height: 19px !important;
+}
+
+.auth-github-icon {
+  width: 21px !important;
+  height: 21px !important;
+  color: #24292f;
+}
+
+.auth-social-button:hover .auth-github-icon {
+  color: #000000;
+}
